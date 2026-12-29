@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Connect | Find Donors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">🩸 Life Connect</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="find.html" class="active">Find Donors</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="request.html">Request Blood</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Find Donors Section -->
+    <section id="find" class="container">
+        <h2>Find Blood Donors</h2>
+        <p class="subtitle">Search for registered blood donors by city and blood group.</p>
+        <div id="apiBanner" class="banner" role="status">Checking backend &amp; database connection...</div>
+
+        <form id="searchForm" class="form-box">
+            <input type="text" id="searchCity" name="searchCity" placeholder="Enter City (e.g., Tirupati)">
+
+            <select id="searchBloodGroup" name="searchBloodGroup">
+                <option value="">Select Blood Group (All)</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+            </select>
+
+            <button type="submit" id="searchBtn">Search Donors</button>
+        </form>
+
+        <!-- Dynamic Search Results -->
+        <div id="donorResults" class="results-container"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>🩸 Life Connect</h3>
+        <p>Donate Blood. Save Lives.</p>
+        <p>Emergency Blood Donor Finder</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Connect | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">🩸 LIFE CONNECT</a>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="find.html">Find Donors</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="request.html">Request Blood</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Every Drop Counts. Every Life Matters.</h1>
+            <p>
+                Connecting blood donors with people in need.
+                Together, we can save lives through technology.
+            </p>
+            <div class="hero-buttons">
+                <a href="find.html" class="btn">Find Blood Donors</a>
+                <a href="register.html" class="btn secondary">Become a Donor</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="dashboard" class="container">
+        <h2>Our Dashboard</h2>
+        <div id="apiBanner" class="banner" role="status">Checking backend &amp; database connection...</div>
+
+        <div class="dashboard-container">
+            <div class="card">
+                <h3 id="donorCount">0</h3>
+                <p>Available Donors</p>
+                <button type="button" id="btnTotalRegisteredDonors" class="mini-btn">
+                    Total Registered Donors
+                </button>
+                <p id="totalRegisteredDonorsOutput" class="count-output"></p>
+            </div>
+
+            <div class="card">
+                <h3 id="requestCount">0</h3>
+                <p>Open Blood Requests</p>
+                <button type="button" id="btnTotalRequestedDonors" class="mini-btn">
+                    Total Requested Donors
+                </button>
+                <p id="totalRequestedDonorsOutput" class="count-output"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h3>🩸 LIFE CONNECT</h3>
+        <p>Donate Blood. Save Lives.</p>
+        <p>Emergency Blood Donor Finder</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

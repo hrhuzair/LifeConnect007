@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Connect | Request Blood</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">🩸 Life Connect</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="find.html">Find Donors</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="request.html" class="active">Request Blood</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="request" class="container">
+        <h2>Emergency Blood Request</h2>
+        <p class="subtitle">Submit an urgent request to reach available donors nearby.</p>
+        <div id="apiBanner" class="banner" role="status">Checking backend &amp; database connection...</div>
+
+        <form id="requestForm" class="form-box">
+            <input type="text" id="patientName" name="patientName" placeholder="Patient Name" required>
+            <input type="text" id="hospitalName" name="hospitalName" placeholder="Hospital Name" required>
+
+            <select id="requiredBloodGroup" name="requiredBloodGroup" required>
+                <option value="">Required Blood Group</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+            </select>
+
+            <input type="text" id="hospitalLocation" name="hospitalLocation" placeholder="Hospital Location / City" required>
+
+            <button type="submit">Submit Request</button>
+        </form>
+
+        <p id="requestMessage" class="status-msg"></p>
+        <div id="matchedResults" class="results-container"></div>
+
+        <div class="recorded-section">
+            <div class="recorded-header">
+                <h3>Your Recorded Blood Requests (This Browser)</h3>
+                <button type="button" id="clearMyRequestsBtn" class="ghost-btn">Clear Local List</button>
+            </div>
+            <div id="myRecordedRequests" class="results-container"></div>
+        </div>
+
+        <div class="recorded-section">
+            <h3>All Open Blood Requests</h3>
+            <div id="requestsList" class="results-container"></div>
+        </div>
+    </section>
+
+    <footer>
+        <h3>🩸 Life Connect</h3>
+        <p>Donate Blood. Save Lives.</p>
+        <p>Emergency Blood Donor Finder</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
